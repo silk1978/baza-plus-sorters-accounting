@@ -1,0 +1,15 @@
+{
+  "name": "ag-grid-example",
+  "dependencies": {
+    "react": "18",
+    "react-dom": "18",
+    "@types/react": "18",
+    "@types/react-dom": "18",
+    "ag-grid-react": "34.1.1",
+    "ag-grid-community": "34.1.1",
+    "ag-grid-enterprise": "34.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22"
+  }
+}

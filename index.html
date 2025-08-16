@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>React Example - Getting Started - Quick Start Example</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style media="only screen">
+      :root,
+      body {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+        -webkit-overflow-scrolling: touch;
+      }
+      html {
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 0;
+        overflow: auto;
+        font-family: -apple-system, "system-ui", "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+          "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+          "Noto Color Emoji";
+      }
+      body {
+        padding: 16px;
+        overflow: auto;
+        background-color: transparent;
+      }
+      #main-container {
+        width: 1200px;
+        height: 800px;
+        margin: 0 auto; /* Center horizontally */
+        display: flex;
+        flex-direction: row; /* Arranges children side-by-side */
+        justify-content: flex-start;
+        align-items: flex-start; /* Aligns items to the top */
+      }
+      #root1 {
+        flex: 3; /* 60% of the width (3/5) */
+        margin-right: 10px;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main-container">
+      <div id="root1"></div>
+    </div>
+
+    <script>
+      var appLocation = "";
+      var boilerplatePath = "";
+      var systemJsMap = {
+        "@ag-grid-community/styles":
+          "https://cdn.jsdelivr.net/npm/@ag-grid-community/styles@34.1.1",
+        "ag-grid-community":
+          "https://cdn.jsdelivr.net/npm/ag-grid-community@34.1.1",
+        "ag-grid-enterprise":
+          "https://cdn.jsdelivr.net/npm/ag-grid-enterprise@latest/dist/ag-grid-enterprise.min.js",
+        "ag-grid-react": "https://cdn.jsdelivr.net/npm/ag-grid-react@34.1.1/",
+      };
+      var systemJsPaths = {
+        "@ag-grid-community/locale":
+          "https://cdn.jsdelivr.net/npm/@ag-grid-community/locale@34.1.1/dist/package/main.cjs.js",
+        "ag-charts-community":
+          "https://cdn.jsdelivr.net/npm/ag-charts-community@12.1.1/",
+        "ag-charts-core": "https://cdn.jsdelivr.net/npm/ag-charts-core@12.1.1/",
+        "ag-charts-react":
+          "https://cdn.jsdelivr.net/npm/ag-charts-react@12.1.1/",
+        "ag-charts-types":
+          "https://cdn.jsdelivr.net/npm/ag-charts-types@12.1.1/",
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@0.19.47/dist/system.js"></script>
+    <script src="systemjs.config.js"></script>
+    <script>
+      System.import('./index.jsx');
+    </script>
+    <script>window.nginxUser = 'NGINX_USER_PLACEHOLDER';</script>
+  </body>
+</html>
